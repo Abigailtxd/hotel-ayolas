@@ -1,0 +1,82 @@
+<!DOCTYPE HTML>
+<html lang="es">
+	<head>
+    	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    	<meta charset="UTF-8">
+    	<link rel="stylesheet" href="style.css" type="text/css">
+    	<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+    	<link rel="preconnect" href="https://fonts.googleapis.com">
+    	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    	<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+    	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+     	<script src="script.js"></script>
+     	<title>Registrarse</title>
+    	<link rel="icon" type="image/png" href="favicon.png">
+	</head>
+	<body class="formularios">
+    	<div class="wrapper"> 
+        	<div class="cabecera">
+            	<header class="hoteldeayolas"> 
+                    <a href="paginadeincio.html">HOTEL NACIONAL DE TURISMO AYOLAS</a>
+                </header>
+                <div class="icono-user">
+                    <div class="dropdown">
+                        <button class="dropbtn">
+                            <span class="bi bi-person"></span>
+                        </button>
+                    </div>
+                   <div class="dropdown-content">
+                       <a href="registroiniciosesion.html">Inicio Sesión</a>
+                       <a href="nuevousuario.html">Registrarse</a>
+                   </div>
+               </div>
+            </div>
+           <div id="myNav" class="overlay">
+
+             
+             <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+
+             <div class="overlay-content">
+               <a href="#">About</a>
+               <a href="#">Services</a>
+               <a href="#">Clients</a>
+               <a href="#">Contact</a>
+             </div>
+
+           </div>
+
+        
+           <span onclick="openNav()" class="bi bi-three-dots-vertical"></span>
+            <div class="button-container">
+                <button class="reserve-button" >Reservar ahora</button>
+            </div>
+        </div>/
+		<form>
+	  		<div class="form-container">
+	  			<div class="formulario">
+	  				<div class="form-group">
+	  		  			<label for="name">Nombre</label> 
+	  		  			<input type="text" class="form-control" placeholder="Introduzca sus nombres completo, por favor"><br>
+	  		  			<label for="lastname">Apellidos</label>
+	  		  			<input type="text" class="form-control"  placeholder="Introduzca su apellidos , por favor">
+	  		  			<label for="id">ID</label>
+	  		  			<input type="number" class="form-control" placeholder="Introduzca su numero de identificación, por favor"><br>
+	  		  			<label for="direccion">Direccion</label>
+	  		    		<input type="text" class="form-control" placeholder="Ingrese su dirección"><br>
+	  		  			<label for="InputEmail">Email</label>
+	  		    		<input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter email">
+	  		    		<small id="emailHelp" class="form-text text-muted">Tu email está seguro con nosotros.</small>
+	  		  </div>
+	  		  <div class="form-group">
+	  		    <label for="InputPassword">Contrasena</label>
+	  		    <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password">
+	  		  </div>
+	  		<div class="button-container">
+	  			<button type="submit" class="btn btn-primary">Submit</button>
+	  		</div>
+	  	</div>
+	  </div>
+	</form>
+</html>
