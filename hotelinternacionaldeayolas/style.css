@@ -8,6 +8,7 @@
 body {
     margin: 0;
     padding: 0;
+    overflow-x: hidden;
 }
 
 @font-face {
@@ -48,27 +49,16 @@ a{
     box-shadow: 5%;
 }
 
-.icono-user {
-    width: 6%;
-    height: 75%;
-    z-index: 10;
-    position: fixed; /* Ensure it is positioned relative to the viewport */
-    top: 37%; /* Center it vertically */
-    left: 1%; /* Adjust this value to move it more to the left */
-    transform: translateY(-50%); /* Center it vertically within the cabecera */
-}
-
-
 .texto p{
     font-family: "Josefin Sans";
     color: white;
-    font-size: 1.75vw;
+    font-size: 1.7vw;
     text-align: left;
 }
 
 .texto h1{
     font-family:"Mrs Saint Delafield";
-    font-size: 9vw;
+    font-size: 8vw;
     color: white;
 }
 
@@ -78,126 +68,6 @@ a{
     top: 10%;
     left: 10%;
     width: 40vw;
-}
-
-
-
-
-.dropdown {
-    position: relative;
-    display: inline-block;
-}
-
-.dropbtn {
-    background-color: transparent;
-    color: white;
-    border: none;
-    font-size: 1.5em;
-    cursor: pointer;
-
-}
-
-.dropdown-content {
-    display: none;
-    position: absolute;
-    background-color: #570000;
-    min-width: 150px;
-    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
-    z-index: 1;
-}
-
-.dropdown-content a {
-    color: white;
-    padding: 12px 16px;
-    text-decoration: none;
-    display: block;
-}
-
-.dropdown-content a:hover {
-    background-color: #7A0000;
-    color: white;
-}
-
-.dropdown:hover .dropdown-content {
-    display: block;
-}
-
-.overlay {
-  height: 100%;
-  width: 0;
-  position: fixed; /* Stay in place */
-  z-index: 9; /* Sit on top */
-  left: 0;
-  top: 0;
-  background-color: rgba(0, 0, 0, 0.9); /* Black with opacity */
-  overflow-x: hidden; /* Disable horizontal scroll */
-  transition: 0.5s; /* Transition effect */
-}
-
-/* Position the content inside the overlay */
-.overlay-content {
-  position: relative;
-  top: 25%; /* 25% from the top */
-  width: 100%;
-  text-align: center;
-  margin-top: 30px;
-}
-
-/* Overlay navigation links */
-.overlay a {
-  padding: 8px;
-  text-decoration: none;
-  font-size: 36px;
-  color: #818181;
-  display: block;
-  transition: 0.3s;
-  z-index: 9;
-}
-
-/* Hover effects for links */
-.overlay a:hover,
-.overlay a:focus {
-  color: #f1f1f1;
-}
-
-/* Close button styling */
-.overlay .closebtn {
-  position: absolute;
-  top: 20px;
-  right: 45px;
-  font-size: 60px;
-  color: #fff;
-  cursor: pointer;
-}
-
-/* Responsive adjustments for small screens */
-@media screen and (max-height: 450px) {
-  .overlay a {
-    font-size: 20px;
-  }
-  .overlay .closebtn {
-    font-size: 40px;
-    top: 15px;
-    right: 35px;
-  }
-}
-
-
-.bi-person{
-    font-size: 4.25vw;
-    vertical-align: center;
-}
-
-.bi-three-dots-vertical{
-    font-size: 3vw;
-    color: white;
-    position: fixed;
-    top: 1.25%;
-    right: 1%;
-    z-index: 8;
-}
-.homepage{
-    background-color: blue;
 }
 
 .hoteldeayolas {
@@ -210,19 +80,26 @@ a{
 }
 
 .slideshow-container{
-    position: absolute;
-    top: 0%;
+    position: relative;
+    top: 0;
     width: 100%;
-    height: 85%;
+    height: 100vh;
     background-color: #FAF9F6;
-
-
+    overflow: hidden;
+   
 }
 
 .mySlides{
     display: none;
+    width: 100%;
+    height: 100%;
 }
 
+.mySlides img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
 .fade {
   animation-name: fade;
   animation-duration: 2s;
@@ -241,22 +118,23 @@ a{
     width: 100%;
     height: 30%;
     position: absolute;
-    top: 75%;
+    top: 50%;
     margin-left: auto;
     margin-right: auto;
     vertical-align: center;
     font-family: Josefin Sans;
     color: whitesmoke;
     text-align: center;
-    opacity: 0.8;
+    opacity: 0.7;
 }
 
 
 .aboutus {
     width: 100%;
-    height: 100%;
+    height: 90vh;
     position: absolute;
-    top: 129%;
+    top: 100vh;
+    overflow: hidden;
     background: rgb(41,0,0);
     background: linear-gradient(90deg, rgba(41,0,0,1) 28%, rgba(102,0,0,1) 55%, rgba(169,15,43,1) 75%);
 }
@@ -265,7 +143,7 @@ a{
     width: 35%;
     height: 46%;
     position: absolute;
-    top: 20%;
+    top: 25vh;
     right: 10%;
     border-right: 50px;
     border-bottom: 50px;
@@ -313,16 +191,16 @@ a{
 
 .rooms {
     width: 100%;
-    height: 100%;
+    height: 90vh;
     position: absolute;
-    top: 225%;
+    top: 190vh;
     background-color: #F9E3DC;
      
 }
 
 .room{
     position: absolute;
-    top: 20%;
+    top: 10vh;
     left: 70%;
     width: 25%;
     height: 25%;
@@ -338,7 +216,7 @@ a{
 
 .room p{ 
     font-family: "Josefin sans";
-    font-size: 2vw;
+    font-size: 1.75vw;
  }
 
 .amenities {
@@ -346,7 +224,7 @@ a{
     width: 100vw;
     height: 95vh;
     position: absolute;
-    top: 325%;
+    top: 280vh;
 }
 
 * {
