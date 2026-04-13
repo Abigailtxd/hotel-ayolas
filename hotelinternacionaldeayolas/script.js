@@ -1,5 +1,10 @@
-let slideIndex = 0;
 
+
+document.addEventListener("DOMContentLoaded", () => {
+    let slideIndex = 0;
+    
+    let currentIndex = 0;
+    moveToSlide(0);
 
 function showSlides() {
     let slides = document.getElementsByClassName("mySlides");
@@ -24,35 +29,35 @@ function showSlides() {
          
     }
     
-    setTimeout(showSlides, 2000);
+    setTimeout(showSlides, 3000);
 }
 
 showSlides();
 
-function openNav() {
-  document.getElementById("myNav").style.width = "100%";
-}
 
-function closeNav() {
-  document.getElementById("myNav").style.width = "0%";
-}
-
-let currentIndex = 0;
 
 function moveToSlide(index) {
   const slides = document.querySelector('.slides');
   const totalSlides = document.querySelectorAll('.slide').length;
 
   currentIndex = (index + totalSlides) % totalSlides; 
-  const offset = -currentIndex * 50; 
+  const offset = -currentIndex * 100; 
   slides.style.transform = `translateX(${offset}%)`; 
 }
 
-const igElement = document.querySelector('.ig');
 
- document.addEventListener("DOMContentLoaded", () => {
-      
-        const igElement = document.querySelector('.ig');
+
+
+
+
+
+
+
+
+
+
+
+const igElement = document.querySelector('.ig');   
         
      
         if (igElement) {
@@ -73,7 +78,8 @@ const igElement = document.querySelector('.ig');
 
             observer.observe(igElement);
         }
-    });
+    
 
 
 
+});

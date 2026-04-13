@@ -81,7 +81,7 @@ a{
 
 .slideshow-container{
     position: relative;
-    top: 0;
+    top: auto;
     width: 100%;
     height: 100vh;
     background-color: #FAF9F6;
@@ -90,6 +90,7 @@ a{
 }
 
 .mySlides{
+    background-color: rgb(249, 227, 220); 
     display: none;
     width: 100%;
     height: 100%;
@@ -102,7 +103,7 @@ a{
 }
 .fade {
   animation-name: fade;
-  animation-duration: 2s;
+  animation-duration: 3s;
 }
 
 @keyframes fade {
@@ -125,15 +126,15 @@ a{
     font-family: Josefin Sans;
     color: whitesmoke;
     text-align: center;
-    opacity: 0.7;
+    opacity: 0.8;
 }
 
 
 .aboutus {
     width: 100%;
     height: 90vh;
-    position: absolute;
-    top: 100vh;
+    position: relative;
+    top: auto;
     overflow: hidden;
     background: rgb(41,0,0);
     background: linear-gradient(90deg, rgba(41,0,0,1) 28%, rgba(102,0,0,1) 55%, rgba(169,15,43,1) 75%);
@@ -191,21 +192,25 @@ a{
 
 .rooms {
     width: 100%;
-    height: 90vh;
-    position: absolute;
-    top: 190vh;
+    height: 95vh;
+    position: relative;
+    top: auto;
     background-color: #F9E3DC;
-     
+    display: flex;
+   
 }
+
+
 
 .room{
     position: absolute;
     top: 10vh;
-    left: 70%;
+    left: 65%;
     width: 25%;
-    height: 25%;
+    height: 40%;
     font-color: #2900;
 
+    
 }
 
 
@@ -223,8 +228,11 @@ a{
     background-color: #CE1235;
     width: 100vw;
     height: 95vh;
-    position: absolute;
-    top: 280vh;
+    position: relative;
+    top: auto;
+    display: flex;
+    flex-direction: row-reverse;
+
 }
 
 * {
@@ -232,14 +240,14 @@ a{
 }
 
 .slider {
-  width: 50vw;
-  text-align: center;
+    width: 50vw;
+    text-align: center;
   overflow: hidden;
+  flex-shrink: 0;
 }
 
 .slides {
   display: flex;
-  
   overflow-x:auto;
   overflow-y: hidden;
   scroll-snap-type: x mandatory;
@@ -248,7 +256,6 @@ a{
   scroll-snap-points-x: repeat(50vw);
   scroll-snap-type: mandatory;
   
-
 }
 
 
@@ -261,28 +268,47 @@ a{
   flex-shrink: 0;
   width: 50vw;
   height: 95vh;
-  margin-right: 50px;
   transform-origin: center center;
   transition: transform 0.5s;
   position: relative;
-
   display: flex;
   justify-content: center;
   align-items: center;
   font-size: 100px;
 }
 
+.slide{
+    width: 50vw;
+    display: flex;
+}
 
 .slide img {
-  object-fit: cover;
-  position: absolute;
-  top: 0;
-  left: 0;
+ 
   width: 50vw;
-  height: 95vh;
-  display: block;
-  height: auto;
+  object-fit: cover;
+  overflow: hidden;
 }
+
+#room-options span{
+    color:#290000 ;
+    background-color:  #F9E3DC;
+    border-color: #290000;
+}
+
+#room-options a:hover{
+    text-decoration: none;
+}
+
+#room-options span:hover{
+    color: #F9E3DC;
+    background-color: #290000;
+    
+
+}
+
+
+
+
 
 
 .slider > a:active {
@@ -304,18 +330,15 @@ a{
 
 .bot {
     display: flex;
-    flex-direction: : column;
+    flex-direction: column;
     justify-content: center;
     position: absolute;
-    left: 47.5%;
-    justify-content: center;
-    display: block;
-    margin: right;
-    position: absolute;
+    left: 49.5%;
+    align-items: center;
     width: 1vw;
-    height: 70vw; /* Fix 'heigth' to 'height' */
-    top: 20%;
+    height: 100%;
     z-index: 6;
+    
 }
 
 .bot span{
@@ -357,7 +380,7 @@ a{
 .textoam{
     position: absolute;
     top: 20%;
-    left: 60%;
+    left: 10%;
     width: 30vw;
 }
 
@@ -373,8 +396,10 @@ a{
     color: #290000;
     font-family: "Josefin Sans";
     font-size: 2vw;
-    text-align: left;
+    text-align: right;
 }
+
+
 
 .overlay {
   position: absolute;
@@ -409,11 +434,72 @@ a{
     -ms-transform: translate(-50%, -50%);
 }
 
+.ubicacion{
+    position: relative;
+    top: auto;
+    width: 100vw;
+    height: 100vh;
+    background-color: #290000;
+}
+
+.mapatexto{
+    width: 50vw;
+    position: absolute;
+    top: 15%;
+    right: 5%;
+    color: #F9E3DC;
+    object-fit: cover;
+}
+
+.map{
+
+    width: 35%;
+    height: 55%;
+    position: relative;
+    top: 22.5%;
+    left: 5%;
+   
+}
+
+.map img{
+    border-radius: 5%;
+    width: 100%;
+    height:100%;
+    
+
+}
+
+.mapatexto h1{
+    font-family:"Mrs Saint Delafield";
+    font-size: 6vw;
+}
+
+.mapatexto p{
+    font-family:"Josefin Sans";
+    font-size: 2vw;
+}
+
+.mapatexto a {
+    color: #F9E3DC;
+    text-decoration: none; 
+}
+
+.mapatexto a:hover {
+    font-family: "Josefin Sans";
+    text-decoration: underline;
+    color: #F9E3DC; 
+}
+
+.mapatexto a:: after{
+    text-decoration: none;
+    
+}
 .restaurante{
     background-color: #F9E3DC;
     width: 100vw;
     height: 100vh;
-    position: inherit;
+    position: relative;
+    top: auto;
 
 }
 
@@ -452,6 +538,7 @@ a{
     border-left: 15px ;
     border-top: 20px;
     border-color: #DE7C5A;
+    object-fit: contain;
 
 }
 
@@ -493,61 +580,7 @@ a{
 }
 
 
-.ubicacion{
-    position: relative;
-    top: 100%;
-    width: 100vw;
-    height: 100vh;
-    background-color: #290000;
-}
 
-.mapatexto{
-    width: 50vw;
-    position: absolute;
-    top: 15%;
-    right: 5%;
-    color: #F9E3DC;
-}
-
-.map{
-
-    width: 35%;
-    height: 55%;
-    position: absolute;
-    top: 15%;
-    left: 5%;
-   
-}
-
-.map img{
-    border-radius: 5%;
-}
-
-.mapatexto h1{
-    font-family:"Mrs Saint Delafield";
-    font-size: 6vw;
-}
-
-.mapatexto p{
-    font-family:"Josefin Sans";
-    font-size: 2vw;
-}
-
-.mapatexto a {
-    color: #F9E3DC;
-    text-decoration: none; 
-}
-
-.mapatexto a:hover {
-    font-family: "Josefin Sans";
-    text-decoration: underline;
-    color: #F9E3DC; 
-}
-
-.mapatexto a:: after{
-    text-decoration: none;
-    
-}
 
 
 .gallery{
@@ -555,8 +588,9 @@ a{
     height: 100vh;
     width: 100vw;
     position: relative;
-    top: 100%;
+    top: auto ;
     justify-content: center;
+    
 }
 
 .textogallery{
@@ -579,7 +613,7 @@ a{
 
 .ig{
     position: absolute;
-    top: 205%;
+    top: 20%;
     left: 5px;
     width: 98%;
     opacity: 0;
@@ -599,24 +633,21 @@ a{
 
 
 
-.pie{
-    position: absolute;
-    top: 715%;
-    width: 100vw;
-    height:    60vh;
-    background-color: #290000;
-}
+
 
 
 .pie {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-around;
-    align-items: flex-start;
-    background-color: #29000; /* Example background for the footer */
-    color: white;
+    align-items: flex-start;/* Example background for the footer */
     padding: 20px;
     width: 100%;
+    height: 40vh;
+    position: relative;
+    top:auto;
+    background-color: #660000;
+    color: white;
 }
 .hoteldeayolas a{
     color: white;
@@ -708,7 +739,7 @@ button:focus,  a:focus{
 .btn-reserva{
     position: absolute;
     top: 75%;
-    left: 70%;
+    left: 65%;
     width: 25%;
     background-color: #290000; 
     color: white; 
